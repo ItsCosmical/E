@@ -9,6 +9,7 @@ const server = http.createServer((req, res) => {
 });
 
 server.on("upgrade", (req, socket, head) => {
+  console.log("Upgrade request:", req.url, req.headers["sec-websocket-protocol"]);
   wisp.routeRequest(req, socket, head);
 });
 
