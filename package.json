@@ -1,8 +1,9 @@
 {
   "name": "wisp-server",
   "version": "1.0.0",
+  "type": "module",
   "scripts": {
-    "start": "npx wisp-js-server -H 0.0.0.0 -P ${PORT:-5001}"
+    "start": "node index.js"
   },
   "dependencies": {
     "@mercuryworkshop/wisp-js": "latest"
